@@ -11232,6 +11232,30 @@ entries:
     - https://mosip.github.io/mosip-helm/ida-auth-12.0.0.tgz
     version: 12.0.0
   - apiVersion: v2
+    created: "2026-12-09T11:50:52.05273398Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      tags:
+      - bitnami-common
+      version: 1.x.x
+    description: 'A Helm chart for MOSIP ID Authentication Service (auth + OTP + internal,
+      consolidated - see Issue #1764)'
+    digest: b14406a7a67933e9619e8c272f2acca3de8d47528302e4d3f66d9e6b44924145
+    home: https://mosip.io
+    keywords:
+    - mosip
+    - ida-auth
+    - ida
+    maintainers:
+    - email: info@mosip.io
+      name: MOSIP
+    name: ida-auth
+    type: application
+    urls:
+    - https://mosip.github.io/mosip-helm/ida-auth-1.4.0-beta.1-develop.tgz
+    version: 1.4.0-beta.1-develop
+  - apiVersion: v2
     created: "2026-09-22T11:24:38.779592098Z"
     dependencies:
     - name: common
@@ -54354,4 +54378,4 @@ entries:
     urls:
     - https://mosip.github.io/mosip-helm/websub-consolidator-0.0.1-develop.tgz
     version: 0.0.1-develop
-generated: "2026-12-08T07:19:31.845547076Z"
+generated: "2026-12-09T11:50:52.051253047Z"
