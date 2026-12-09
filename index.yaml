@@ -33260,7 +33260,7 @@ entries:
     - https://mosip.github.io/mosip-helm/prereg-batchjob-1.1.5.tgz
     version: 1.1.5
   - apiVersion: v2
-    created: "2026-12-02T08:46:15.34663275Z"
+    created: "2026-12-09T14:19:33.540285597Z"
     dependencies:
     - name: common
       repository: https://charts.bitnami.com/bitnami
@@ -33268,7 +33268,7 @@ entries:
       - bitnami-common
       version: 1.x.x
     description: A Helm chart for MOSIP Pre-registration Batchjob service
-    digest: 3211d378d984998eb009e78e6c5bc8007b0f4ef0566bf8d86888927634f75e89
+    digest: fdd93c6e64823f14c11283d14bec399f626044b6ac393d05936ee5df1cbfe8d7
     home: https://mosip.io
     keywords:
     - mosip
@@ -34748,6 +34748,31 @@ entries:
     urls:
     - https://mosip.github.io/mosip-helm/prereg-gateway-0.0.1-develop.tgz
     version: 0.0.1-develop
+  prereg-service:
+  - apiVersion: v2
+    created: "2026-12-09T14:19:33.541938803Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      tags:
+      - bitnami-common
+      version: 1.x.x
+    description: Helm chart for the consolidated MOSIP Pre-Registration HTTP service
+      (application, datasync, captcha)
+    digest: 77fcbafad34a9bffdbb0d876af1ffe20735e9e69466b0bc6d018a339a2f68e98
+    home: https://mosip.io
+    keywords:
+    - mosip
+    - prereg-service
+    - kernel
+    maintainers:
+    - email: info@mosip.io
+      name: MOSIP
+    name: prereg-service
+    type: application
+    urls:
+    - https://mosip.github.io/mosip-helm/prereg-service-0.0.1-develop.tgz
+    version: 0.0.1-develop
   prereg-ui:
   - apiVersion: v2
     created: "2025-03-27T14:53:07.4694322+05:30"
@@ -35028,7 +35053,7 @@ entries:
     - https://mosip.github.io/mosip-helm/prereg-ui-1.1.5.tgz
     version: 1.1.5
   - apiVersion: v2
-    created: "2026-06-05T10:03:54.343381856Z"
+    created: "2026-12-09T14:19:33.543532239Z"
     dependencies:
     - name: common
       repository: https://charts.bitnami.com/bitnami
@@ -35036,7 +35061,7 @@ entries:
       - bitnami-common
       version: 1.x.x
     description: A Helm chart for MOSIP Pre-registration UI
-    digest: b84829eda4572b511ef9ccbbd08e81af86addfb506781a5713410cf81a9d88ca
+    digest: a01d840cf8bd053556a464787fb6700236747a03d98eb4acc46912569b70fb04
     home: https://mosip.io
     keywords:
     - mosip
@@ -35606,20 +35631,21 @@ entries:
     - https://mosip.github.io/mosip-helm/pridgenerator-1.1.5.tgz
     version: 1.1.5
   - apiVersion: v2
-    created: "2026-10-26T12:58:40.242804131Z"
+    created: "2026-12-09T14:19:33.545215461Z"
     dependencies:
     - name: common
       repository: https://charts.bitnami.com/bitnami
       tags:
       - bitnami-common
       version: 1.x.x
-    description: A Helm chart for MOSIP PRIDgenerator module
-    digest: 97b4400fcf991cae5297704a1534d917252683e3156cd65385d08521a805214f
+    description: Helm chart for MOSIP PRID generator (lives in pre-registration; separate
+      JVM from the HTTP service)
+    digest: be5af8472f99d51ce8122845ce6605f8b4ae65530970aaaa7c2cba01537bc0c3
     home: https://mosip.io
     keywords:
     - mosip
     - pridgenerator
-    - kernel
+    - prereg
     maintainers:
     - email: info@mosip.io
       name: MOSIP
@@ -54378,4 +54404,4 @@ entries:
     urls:
     - https://mosip.github.io/mosip-helm/websub-consolidator-0.0.1-develop.tgz
     version: 0.0.1-develop
-generated: "2026-12-09T11:50:52.051253047Z"
+generated: "2026-12-09T14:19:33.538457934Z"
