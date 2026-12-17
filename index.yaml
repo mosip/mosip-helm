@@ -48887,6 +48887,29 @@ entries:
     - https://mosip.github.io/mosip-helm/resident-ui-12.0.1-B2.tgz
     version: 12.0.1-B2
   - apiVersion: v2
+    created: "2026-12-17T13:28:09.839750645Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      tags:
+      - bitnami-common
+      version: 1.x.x
+    description: A Helm chart for resident-ui
+    digest: 6a7c6a25343954a1e7908e06aac26393092c8b85846508512c213ca395e3f08e
+    home: https://mosip.io
+    keywords:
+    - mosip
+    - resident-ui
+    - kernel
+    maintainers:
+    - email: info@mosip.io
+      name: MOSIP
+    name: resident-ui
+    type: application
+    urls:
+    - https://mosip.github.io/mosip-helm/resident-ui-0.9.2-develop.tgz
+    version: 0.9.2-develop
+  - apiVersion: v2
     created: "2025-03-27T14:53:08.9942651+05:30"
     dependencies:
     - name: common
@@ -54404,4 +54427,4 @@ entries:
     urls:
     - https://mosip.github.io/mosip-helm/websub-consolidator-0.0.1-develop.tgz
     version: 0.0.1-develop
-generated: "2026-12-17T05:47:56.440533694Z"
+generated: "2026-12-17T13:28:09.838074067Z"
