@@ -29753,6 +29753,28 @@ entries:
     version: 0.0.1-develop
   pmp-ui-v2:
   - apiVersion: v2
+    created: "2026-12-18T14:14:32.719288156Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      tags:
+      - bitnami-common
+      version: 1.x.x
+    description: A Helm chart for MOSIP pmp uiv2 UI module
+    digest: 329d8fcdd87b837142f5486c8808f015f27ff630db08913bbc88c1cf899b2da0
+    home: https://mosip.io
+    keywords:
+    - mosip
+    - pmp
+    maintainers:
+    - email: info@mosip.io
+      name: MOSIP
+    name: pmp-ui-v2
+    type: application
+    urls:
+    - https://mosip.github.io/mosip-helm/pmp-ui-v2-1.3.1-develop.tgz
+    version: 1.3.1-develop
+  - apiVersion: v2
     created: "2026-11-20T12:13:37.392087615Z"
     dependencies:
     - name: common
@@ -54473,4 +54495,4 @@ entries:
     urls:
     - https://mosip.github.io/mosip-helm/websub-consolidator-0.0.1-develop.tgz
     version: 0.0.1-develop
-generated: "2026-12-18T11:10:29.136177391Z"
+generated: "2026-12-18T14:14:32.716794548Z"
