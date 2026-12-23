@@ -4104,7 +4104,7 @@ entries:
     - https://mosip.github.io/mosip-helm/authmanager-1.1.5.tgz
     version: 1.1.5
   - apiVersion: v2
-    created: "2026-12-23T12:32:00.397522558Z"
+    created: "2026-12-23T13:36:38.899297896Z"
     dependencies:
     - name: common
       repository: https://charts.bitnami.com/bitnami
@@ -4112,7 +4112,7 @@ entries:
       - bitnami-common
       version: 1.x.x
     description: A Helm chart for MOSIP Authentication Manager module
-    digest: c54636e92128c024884c489028c82fa644049d4697046d58c837a53815be0377
+    digest: 74169121bc04006d200edb2c8aad995e4a243cc20b5d3a6433aa43b81a016e5c
     home: https://mosip.io
     keywords:
     - mosip
@@ -5834,6 +5834,29 @@ entries:
     version: 12.0.1-B2
   - apiVersion: v2
     appVersion: 1.1.2
+    created: "2026-12-23T13:36:38.899933164Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      tags:
+      - bitnami-common
+      version: 1.x.x
+    description: A Helm chart for deploying secrets required by MOSIP config-server
+    digest: 37c0de6195fa98d4ea61c18173ffa7dd4b4f6c94dd8d90d71f8a9cdf3d7a52f8
+    home: https://mosip.io
+    keywords:
+    - config-server
+    - conf-secrets
+    maintainers:
+    - email: info@mosip.io
+      name: MOSIP
+    name: conf-secrets
+    type: application
+    urls:
+    - https://mosip.github.io/mosip-helm/conf-secrets-1.4.0-develop.tgz
+    version: 1.4.0-develop
+  - apiVersion: v2
+    appVersion: 1.1.2
     created: "2026-11-26T14:39:54.601357888Z"
     dependencies:
     - name: common
@@ -6374,6 +6397,28 @@ entries:
     urls:
     - https://mosip.github.io/mosip-helm/config-server-12.0.0.tgz
     version: 12.0.0
+  - apiVersion: v2
+    appVersion: 1.1.2
+    created: "2026-12-23T13:36:38.902376112Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      tags:
+      - bitnami-common
+      version: 1.x.x
+    description: A Helm chart for configuration of MOSIP modules
+    digest: 4350a46137c4016af83c07eb9b2ab5e6bc6a714521f2cebe6719c2b3eef75057
+    home: https://mosip.io
+    keywords:
+    - config-server
+    maintainers:
+    - email: info@mosip.io
+      name: MOSIP
+    name: config-server
+    type: application
+    urls:
+    - https://mosip.github.io/mosip-helm/config-server-1.4.0-develop.tgz
+    version: 1.4.0-develop
   - apiVersion: v2
     appVersion: 1.1.2
     created: "2026-11-26T14:39:54.604171627Z"
@@ -13895,6 +13940,29 @@ entries:
     urls:
     - https://mosip.github.io/mosip-helm/idgenerator-12.0.0.tgz
     version: 12.0.0
+  - apiVersion: v2
+    created: "2026-12-23T13:36:38.903555595Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      tags:
+      - bitnami-common
+      version: 1.x.x
+    description: A Helm chart for MOSIP Idgenerator module
+    digest: cda16e86211827cfbb0d94babdc0608637bf4251351ef28cc3f0ab16626b4c2e
+    home: https://mosip.io
+    keywords:
+    - mosip
+    - idgenerator
+    - kernel
+    maintainers:
+    - email: info@mosip.io
+      name: MOSIP
+    name: idgenerator
+    type: application
+    urls:
+    - https://mosip.github.io/mosip-helm/idgenerator-1.4.0-develop.tgz
+    version: 1.4.0-develop
   - apiVersion: v2
     created: "2026-11-26T14:39:54.605478985Z"
     dependencies:
@@ -26151,6 +26219,29 @@ entries:
     urls:
     - https://mosip.github.io/mosip-helm/notifier-12.0.0.tgz
     version: 12.0.0
+  - apiVersion: v2
+    created: "2026-12-23T13:36:38.905362268Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      tags:
+      - bitnami-common
+      version: 1.x.x
+    description: A Helm chart for MOSIP Notifier module
+    digest: 0e3adaef177bc765b3ae8355c2364d8f415e0cc71ca3703233a5afdf4279762a
+    home: https://mosip.io
+    keywords:
+    - mosip
+    - notifier
+    - kernel
+    maintainers:
+    - email: info@mosip.io
+      name: MOSIP
+    name: notifier
+    type: application
+    urls:
+    - https://mosip.github.io/mosip-helm/notifier-1.4.0-develop.tgz
+    version: 1.4.0-develop
   - apiVersion: v2
     created: "2026-11-26T14:39:54.606549778Z"
     dependencies:
@@ -54495,4 +54586,4 @@ entries:
     urls:
     - https://mosip.github.io/mosip-helm/websub-consolidator-0.0.1-develop.tgz
     version: 0.0.1-develop
-generated: "2026-12-23T13:06:34.767620811Z"
+generated: "2026-12-23T13:36:38.897235543Z"
