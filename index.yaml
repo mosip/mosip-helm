@@ -38065,6 +38065,30 @@ entries:
     version: 1.1.5
   regproc-eis:
   - apiVersion: v2
+    created: "2026-12-24T03:53:41.465960592Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      tags:
+      - bitnami-common
+      version: 1.x.x
+    description: A Helm chart for MOSIP Registration Processor External Integration
+      Service
+    digest: 40d996f9353bc659d4779ba2b05eb5f7ed2497ab21a3dc1ede339565e88795e8
+    home: https://mosip.io
+    keywords:
+    - mosip
+    - regproc-eis
+    - regproc
+    maintainers:
+    - email: info@mosip.io
+      name: MOSIP
+    name: regproc-eis
+    type: application
+    urls:
+    - https://mosip.github.io/mosip-helm/regproc-eis-1.4.0-develop.tgz
+    version: 1.4.0-develop
+  - apiVersion: v2
     appVersion: 1.1.5
     created: "2025-03-27T14:53:07.910494+05:30"
     dependencies:
@@ -38090,6 +38114,30 @@ entries:
     - https://mosip.github.io/mosip-helm/regproc-eis-1.1.5.tgz
     version: 1.1.5
   regproc-external:
+  - apiVersion: v2
+    created: "2026-12-24T03:53:41.467047087Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      tags:
+      - bitnami-common
+      version: 1.x.x
+    description: A Helm chart for MOSIP Registration Processor External Integration
+      stage
+    digest: 9eca01e7446df1ad8158f2040bf8ef9929561bfbfbbbbcb93821146dc1e5edbf
+    home: https://mosip.io
+    keywords:
+    - mosip
+    - regproc-external
+    - regproc
+    maintainers:
+    - email: info@mosip.io
+      name: MOSIP
+    name: regproc-external
+    type: application
+    urls:
+    - https://mosip.github.io/mosip-helm/regproc-external-1.4.0-develop.tgz
+    version: 1.4.0-develop
   - apiVersion: v2
     appVersion: 1.1.5
     created: "2025-03-27T14:53:07.9148204+05:30"
@@ -54586,4 +54634,4 @@ entries:
     urls:
     - https://mosip.github.io/mosip-helm/websub-consolidator-0.0.1-develop.tgz
     version: 0.0.1-develop
-generated: "2026-12-23T13:36:38.897235543Z"
+generated: "2026-12-24T03:53:41.464647207Z"
