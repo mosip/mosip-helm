@@ -27626,6 +27626,29 @@ entries:
     - https://mosip.github.io/mosip-helm/otpmanager-12.0.0.tgz
     version: 12.0.0
   - apiVersion: v2
+    created: "2026-12-24T05:58:17.174479874Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      tags:
+      - bitnami-common
+      version: 1.x.x
+    description: A Helm chart for MOSIP OTPManager module
+    digest: 744548bcf307d82237b45dc948fee05dd1a1b0edf787295b1787280316ab42c4
+    home: https://mosip.io
+    keywords:
+    - mosip
+    - otpmanager
+    - kernel
+    maintainers:
+    - email: info@mosip.io
+      name: MOSIP
+    name: otpmanager
+    type: application
+    urls:
+    - https://mosip.github.io/mosip-helm/otpmanager-1.4.0-develop.tgz
+    version: 1.4.0-develop
+  - apiVersion: v2
     created: "2025-12-23T15:26:11.395413804Z"
     dependencies:
     - name: common
@@ -54634,4 +54657,4 @@ entries:
     urls:
     - https://mosip.github.io/mosip-helm/websub-consolidator-0.0.1-develop.tgz
     version: 0.0.1-develop
-generated: "2026-12-24T03:53:41.464647207Z"
+generated: "2026-12-24T05:58:17.173313596Z"
