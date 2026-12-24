@@ -6796,6 +6796,29 @@ entries:
     version: 0.0.1-develop
   converters:
   - apiVersion: v2
+    created: "2026-12-24T07:45:01.157287935Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      tags:
+      - bitnami-common
+      version: 1.x.x
+    description: A Helm chart for MOSIP converters module
+    digest: 50a6e7e5b655802ee27a4539fb827afd4a646700d3ccb7de2010a20c273497a4
+    home: https://mosip.io
+    keywords:
+    - mosip
+    - converters
+    - kernel
+    maintainers:
+    - email: info@mosip.io
+      name: MOSIP
+    name: converters
+    type: application
+    urls:
+    - https://mosip.github.io/mosip-helm/converters-1.4.0-beta.1-develop.tgz
+    version: 1.4.0-beta.1-develop
+  - apiVersion: v2
     created: "2025-12-23T15:27:39.027941014Z"
     dependencies:
     - name: common
@@ -54680,4 +54703,4 @@ entries:
     urls:
     - https://mosip.github.io/mosip-helm/websub-consolidator-0.0.1-develop.tgz
     version: 0.0.1-develop
-generated: "2026-12-24T05:59:20.986899705Z"
+generated: "2026-12-24T07:45:01.156014787Z"
